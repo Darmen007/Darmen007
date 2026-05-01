@@ -1,16 +1,20 @@
-## Hi there 👋
+Hey, I'm Darmen 👋
 
-<!--
-**Darmen007/Darmen007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and musician. I build web applications with modern tools and create music in my spare time.
 
-Here are some ideas to get you started:
+**What I'm working on:**
+- CloudSync — a data synchronization platform built with Next.js & TypeScript
+- Exploring edge computing and serverless architecture
+- Music production and sound design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use daily:**
+- Next.js, React, TypeScript
+- Tailwind CSS, Node.js
+- Cloud platforms (Vercel)
+
+**When I'm not coding:**
+You'll find me making music, experimenting with synths, or digging for records.
+
+---
+
+*Currently open to interesting projects.*
